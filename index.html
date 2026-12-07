@@ -64,6 +64,11 @@ h2.sec{
   margin-top:3px;color:#fff;background:var(--b);white-space:nowrap;
 }
 .srcref{font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.4}
+.doclist{display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.docitem{display:flex;align-items:center;gap:8px;padding:5px 8px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);font-size:12.5px;line-height:1.3}
+.docitem img{width:56px;height:42px;object-fit:cover;border-radius:4px;flex:none;background:var(--rule)}
+.doccap{flex:1;min-width:0}
+.docfull{white-space:nowrap;font-size:11.5px;padding:2px 7px;border:1px solid var(--rule);border-radius:10px}
 @media (max-width:420px){
   .card-wrap{padding:14px 14px 36px}
   h1.pname{font-size:23px}
@@ -132,7 +137,7 @@ function toggleTheme(){
 </main>
 <script>
 (function(){
-  var MAP={"23":"felician","24":"kondratovich","25":"carl","26":"zelmer","27":"bartholomew","28":"pechoro","29":"stankevich_n","30":"kmitto","15":"matvey","16":"stembrich","17":"ivan_pior","18":"stankevich_f","7":"robert","8":"klementina","9":"vasiliy_r","10":"evfrosiniya_r","3":"vladimir","4":"valentina","1":"valeriy","31":"davyd_t","32":"elena_f","19":"ananiy_t","20":"evdokia_n","11":"maksim_t","12":"pelageya_e","5":"mikhail_t","37":"petr_c","36":"aleksey_c","34":"leon_p","35":"maria_b","33":"filimon_p","2":"galina","6":"lyudmila_n","13":"nikifor_d","14":"marfa_m","22":"maksim_dz","21":"gerasim_d","38":"boris_d","39":"cecilia_m"};
+  var MAP={"23":"felician","24":"kondratovich","25":"carl","26":"zelmer","45":"fedor_pior","44":"nikolay_pior0","43":"ivan_pior0","42":"karl_pior","40":"pavel_pior","41":"klara_pior","27":"bartholomew","28":"pechoro","55":"martin_pech","54":"kuzma_pech","53":"timofey_pech","52":"mikhail_pech","51":"yakov_pech","49":"vladislav_pech","50":"maryana_chigir","48":"petr_vlad","46":"kazimir_pech","47":"marfa_bord","29":"stankevich_n","30":"kmitto","15":"matvey","16":"stembrich","17":"ivan_pior","18":"stankevich_f","7":"robert","8":"klementina","9":"vasiliy_r","10":"evfrosiniya_r","3":"vladimir","4":"valentina","1":"valeriy","31":"davyd_t","32":"elena_f","19":"ananiy_t","20":"evdokia_n","11":"maksim_t","12":"pelageya_e","5":"mikhail_t","37":"petr_c","36":"aleksey_c","34":"leon_p","35":"maria_b","33":"filimon_p","56":"irina_f","2":"galina","6":"lyudmila_n","13":"nikifor_d","14":"marfa_m","21":"gerasim_d","57":"sofia_d","38":"boris_d","39":"cecilia_m"};
   var f=document.getElementById("f"),n=document.getElementById("n"),err=document.getElementById("err");
   function fail(){err.hidden=false;n.setAttribute("aria-invalid","true");n.focus();n.select();}
   f.addEventListener("submit",function(e){
