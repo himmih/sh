@@ -68,6 +68,14 @@ h2.sec{
 .docitem img{width:56px;height:42px;object-fit:cover;border-radius:4px;flex:none;background:var(--rule)}
 .doccap{flex:1;min-width:0}
 .docfull{white-space:nowrap;font-size:11.5px;padding:2px 7px;border:1px solid var(--rule);border-radius:10px}
+.docmore{margin-top:6px}
+.docmore > summary{
+  display:inline-block;cursor:pointer;list-style:none;
+  border:1px solid var(--rule);border-radius:14px;padding:3px 11px;
+  font-size:12.5px;background:var(--bg);color:var(--accent);user-select:none;
+}
+.docmore > summary::-webkit-details-marker{display:none}
+.docmore[open] > summary{margin-bottom:6px;color:var(--muted)}
 @media (max-width:420px){
   .card-wrap{padding:14px 14px 36px}
   h1.pname{font-size:23px}
